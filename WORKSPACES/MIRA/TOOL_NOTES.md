@@ -1,5 +1,10 @@
 # Tool notes — live
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> For assistant/worker archive retrieval, use the connected **GitHub tool** to inspect repository trees, indexes, source files, request records, and workflow definitions; invoke the documented GitHub Actions workflow when appropriate; and retrieve generated artifacts and provenance through GitHub. Generic GitHub code search alone is not complete archive coverage and is not execution of a native search engine. If a required operation is unavailable, state the blocker and report coverage honestly.
+>
+
 Initial finding: generic GitHub metadata/code search is not sufficient for HSH_RESOURCES archive coverage. Prefer repository tree traversal plus maintained human/derived indexes and native scripts.
 
 Known useful HSH_RESOURCES surfaces:
