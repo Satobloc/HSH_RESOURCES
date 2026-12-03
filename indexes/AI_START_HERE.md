@@ -1,5 +1,10 @@
 # HSH_RESOURCES — AI / LLM Start Here
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Mysearch and Mersearch are repository-resident search systems, not standalone ChatGPT connector tools. Operate their documented interfaces through the connected **GitHub tool**: read/write the repository request/configuration files, invoke the documented GitHub Actions/workflow interfaces when that operation is available, and retrieve the resulting artifacts/receipts through GitHub. Do not treat GitHub code search as execution of Mysearch or Mersearch. If the required GitHub operation is not exposed in the current session, state that exact blocker and do not claim a search ran; use generic GitHub search only as an explicitly labelled fallback when appropriate.
+>
+
 > # **CRITICAL: MYSEARCH / MERSEARCH ARE ARCHIVE-RESIDENT SYSTEMS, NOT STANDALONE TOOLS**
 >
 > **THERE IS NO SEPARATE “TOOL EXPOSURE” FOR EITHER ONE.** Do not look for, request, or expect standalone Mysearch/Mersearch connector tools. Their implementations and operating interfaces live in the archives. Use them **through the connected archive connector**, whose repository read/write, workflow/Actions, and artifact operations provide access to the archived search systems. For archive-search tasks, use Mysearch/Mersearch **instead of the connector's generic search functions** wherever the documented bespoke route supports the task. Generic GitHub/code search is fallback only when that route genuinely cannot be operated; disclose the blocker and never mislabel fallback results.
