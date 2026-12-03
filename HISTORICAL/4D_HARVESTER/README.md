@@ -5,6 +5,12 @@
 > This Fourth-Dimension History Harvester is a separate Python CLI for searching external source providers and collecting candidate records. Its documented execution route is a local Python environment with a checkout of this repository. The connected GitHub tool can inspect and manage its repository files, but this repository currently documents no GitHub Actions workflow that executes the harvester; do not claim that the GitHub tool has run it. Do not confuse this provider-facing collector with the three-archive Mysearch/Mersearch search systems, whose interfaces are operated through the GitHub tool.
 >
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Use the connected **GitHub tool** as the assistant/worker interface for repository-resident search software: inspect repository documentation, source files, request/configuration records, dispatch a documented GitHub Actions workflow when one exists, and retrieve its artifacts, manifests, receipts, and results through GitHub. Mysearch and Mersearch are not standalone ChatGPT connector tools; generic GitHub code search is not execution of either engine. If the required GitHub operation or workflow is unavailable, disclose the blocker and do not claim a search ran.
+>
+> **Execution distinction:** Use the connected GitHub tool to inspect and manage this repository's harvester configuration, source code, and records. The current documented execution path is a local Python CLI; this repository does not presently document a GitHub Actions workflow that runs the harvester. Do not claim the GitHub tool has executed a harvest unless such a workflow is added and its run is verified.
+>
 **Version:** 0.2.1  
 **Repository:** `Satobloc/HSH_RESOURCES`  
 **Tool and configuration location:** `HISTORICAL/4D_HARVESTER/`  
