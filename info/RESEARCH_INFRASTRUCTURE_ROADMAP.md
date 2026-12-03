@@ -1,5 +1,10 @@
 # SAT / H(s)H Research Infrastructure Roadmap
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Use the connected **GitHub tool** as the assistant/worker interface for repository-resident search software: inspect repository documentation, source files, request/configuration records, dispatch a documented GitHub Actions workflow when one exists, and retrieve its artifacts, manifests, receipts, and results through GitHub. Mysearch and Mersearch are not standalone ChatGPT connector tools; generic GitHub code search is not execution of either engine. If the required GitHub operation or workflow is unavailable, disclose the blocker and do not claim a search ran.
+>
+
 Status: active implementation plan
 
 This document coordinates the repository work needed to make the SAT/H(s)H archive searchable, analyzable, citation-ready, and useful for theorybuilding without changing the evidentiary status of the underlying material.
