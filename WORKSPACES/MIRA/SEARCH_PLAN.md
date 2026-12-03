@@ -1,5 +1,10 @@
 # Search plan
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> For assistant/worker archive retrieval, use the connected **GitHub tool** to inspect repository trees, indexes, source files, request records, and workflow definitions; invoke the documented GitHub Actions workflow when appropriate; and retrieve generated artifacts and provenance through GitHub. Generic GitHub code search alone is not complete archive coverage and is not execution of a native search engine. If a required operation is unavailable, state the blocker and report coverage honestly.
+>
+
 ## Cross-archive native-tool harvest
 Search all three active repositories for:
 - Mersearch / Mercer_Searcher / Mercer search helpers

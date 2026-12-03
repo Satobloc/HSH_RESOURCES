@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+
+Assistant/worker access: use the connected GitHub tool to inspect this indexer's source,
+configuration, inputs, and generated index artifacts. The script itself is a local Python
+utility; do not claim the GitHub tool executed it unless a documented and verified GitHub
+Actions workflow is added. Record any unavailable execution route explicitly.
 """Build a deterministic structural catalog of HSH resource files.
 
 The index records presence and byte identity. It does not assign scientific or

@@ -1,5 +1,10 @@
 # Research questions and evidence-acquisition plan
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Use the connected **GitHub tool** as the assistant/worker interface for repository-resident search and indexing work: inspect source files, indexes, request/configuration records, and workflow definitions; invoke a documented GitHub Actions workflow when one exists; and retrieve artifacts, manifests, receipts, and results through GitHub. Generic GitHub code search alone is not complete archive coverage and is not execution of a native search engine. If a required operation is unavailable, state the blocker and report coverage honestly.
+>
+
 **Scope:** physical/spatial higher-dimensional thought in physics and adjacent sciences, c. 1870–1945; the Zöllner–Slade affair; the public and professional association of higher space with spiritualism; and possible effects on academic careers, publication, institutional affiliation, and research choices.
 
 **Operating rule:** no inference of suppression, causation, or professional penalty from chronology or search-result frequency alone. Preserve the distinction between explicit contemporaneous testimony, independently corroborated outcomes, temporal association, and later interpretation.

@@ -1,5 +1,9 @@
 # Fourth-Dimension History Research Collection
 
+> **SEARCH-SOFTWARE ACCESS — USE THE CONNECTED GITHUB TOOL**
+>
+> Use the connected **GitHub tool** as the assistant/worker interface for repository-resident search software: inspect repository documentation, source files, request/configuration records, dispatch a documented GitHub Actions workflow when one exists, and retrieve its artifacts, manifests, receipts, and results through GitHub. Mysearch and Mersearch are not standalone ChatGPT connector tools; generic GitHub code search is not execution of either engine. If the required GitHub operation or workflow is unavailable, disclose the blocker and do not claim a search ran.
+>
 This is a dedicated evidence-acquisition workspace for investigating the history of physical/spatial higher-dimensional thought, the Zöllner–Slade affair, the association of the fourth dimension with spiritualism, and possible academic/professional consequences.
 
 It is **not** a historical synthesis and does not pre-judge whether stigma caused any particular career or research outcome.
