@@ -1,5 +1,10 @@
 # Fourth-Dimension History Harvester
 
+> **EXECUTION ROUTE — DISTINCT FROM MYSEARCH / MERSEARCH**
+>
+> This Fourth-Dimension History Harvester is a separate Python CLI for searching external source providers and collecting candidate records. Its documented execution route is a local Python environment with a checkout of this repository. The connected GitHub tool can inspect and manage its repository files, but this repository currently documents no GitHub Actions workflow that executes the harvester; do not claim that the GitHub tool has run it. Do not confuse this provider-facing collector with the three-archive Mysearch/Mersearch search systems, whose interfaces are operated through the GitHub tool.
+>
+
 **Version:** 0.2.1  
 **Repository:** `Satobloc/HSH_RESOURCES`  
 **Tool and configuration location:** `HISTORICAL/4D_HARVESTER/`  
