@@ -152,11 +152,11 @@ Use scoped labels only:
 
 Do not use an unqualified `FIRST` field.
 
-## Privacy / quarantine
+## Repository visibility / source restrictions
 
-The full combined index remains in private `HSH_RESOURCES` because it may point to private analytics/source locations. A later public guide can be generated as a sanitized projection containing only explicitly public source instances.
+`HSH_RESOURCES` is a public GitHub repository. This guide, its source-location records, and its generated indexes are therefore publicly readable; directory names or historical labels do not create an access-control boundary. The `repository_visibility` field in `SOURCE_LOCATIONS.csv` records GitHub repository visibility only. It does **not** certify that an original platform export, analytics record, transcript, or third-party source may be republished or reused elsewhere. Preserve source-specific terms, consent, privacy, and publication restrictions, and keep genuinely restricted material out of this public repository.
 
-`PRIOR_ART` and any other quarantined root are excluded **before traversal**. They are not podcast discovery inputs.
+`PRIOR_ART` and any other quarantined root remain excluded **before traversal** under their source-classification and workflow controls. They are not podcast discovery inputs.
 
 ## Build / refresh
 
