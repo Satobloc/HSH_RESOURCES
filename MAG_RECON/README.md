@@ -146,13 +146,13 @@ Every derived record should retain when available:
 
 Use `unknown` or `unresolved` rather than filling gaps by inference.
 
-## Private workspace
+## Work-in-progress workspace
 
-Working material that is useful to the editor but not yet appropriate for the durable/public-facing reconstruction layer should go to:
+Working material useful to the editor but not yet ready for the durable/canonical reconstruction layer may go to the work-in-progress area below. **HSH_RESOURCES is public; this directory is publicly readable.** Do not store confidential, personal, source-restricted, or access-controlled material here.
 
 `HSH_RESOURCES/PRIVATE_WORKSPACE/MAG_RECON/`
 
-Use that private home for Sites feedback, alternate reconstructions, prompt harvests, image experiments, module candidates, temporary page maps, ambiguity cards, and editorial scratch.
+Use that work-in-progress home for Sites feedback, alternate reconstructions, prompt harvests, image experiments, module candidates, temporary page maps, ambiguity cards, and editorial scratch that are suitable for storage in a public repository.
 
 The general workspace routing policy lives at:
 

@@ -1,6 +1,6 @@
 # HSH Resources
 
-> **2026-10-10 INTERNAL CROSS-FORMALISM REFERENCE INDEX:** [indexes/CROSS_FORMALISM_REFERENCE_INDEX_2026-10-10.md](indexes/CROSS_FORMALISM_REFERENCE_INDEX_2026-10-10.md). Private routing only; this index must not become a public cross-link target.
+> **2026-10-10 CROSS-FORMALISM REFERENCE INDEX:** [indexes/CROSS_FORMALISM_REFERENCE_INDEX_2026-10-10.md](indexes/CROSS_FORMALISM_REFERENCE_INDEX_2026-10-10.md). This is a public navigation aid into the reference library, not a theory-authority surface.
 
 
 > **Human-facing catalog:** [`!_HSH_RESOURCES_INDEX.md`](!%5FHSH%5FRESOURCES%5FINDEX.md)  
@@ -9,26 +9,25 @@
 THE CONTENTS OF THIS REPO ARE STRICTLY FOR INFORMATION AND PRIOR ART CITATIONS AS NEEDED.
 NOTHING IN THIS ARCHIVE BINDS SAT/H(S)H HUMAN OR LLM THEORISTS TO THEIR FINDINGS AND ACCURACY SHOULD NOT BE ASSUMED.
 
-## PRIVATE REFERENCE BOUNDARY
+## PUBLIC REFERENCE LIBRARY AND CITATION BOUNDARY
 
-**This repository is not part of the public SAT/H(s)H cross-link surface.** The public bidirectional provenance/navigation pair is:
+`Satobloc/HSH_RESOURCES` is a **public research and reference library**. Its repository paths, files, indexes, and derived navigation artifacts may be linked directly from public HsH and SAT/archive documentation when that improves discovery, provenance, or reproducibility.
 
-**`Satobloc/HsH` ↔ `Satobloc/SAT_THEORY_ARCHIVE_2023-25`**
+The three repositories have distinct roles:
 
-HSH_RESOURCES is private research infrastructure. Use links/paths inside it for internal retrieval only. Do **not** make a public HsH/archive document depend on a private HSH_RESOURCES URL.
+- [`Satobloc/HsH`](https://github.com/Satobloc/HsH) — current H(s)H project record, theory-status routing, derivations, audits, and formalization.
+- [`Satobloc/SAT_THEORY_ARCHIVE_2023-25`](https://github.com/Satobloc/SAT_THEORY_ARCHIVE_2023-25) — historical SAT development and provenance archive.
+- [`Satobloc/HSH_RESOURCES`](https://github.com/Satobloc/HSH_RESOURCES) — public supporting literature, datasets, reference material, extraction, indexes, and research tooling.
 
-When material found here is used in public-facing HsH/archive work, carry it across the boundary in a usable public form:
+Public availability does not make a source authoritative, establish that it supports a particular claim, or grant additional copyright, licensing, privacy, or redistribution rights. HSH_RESOURCES remains a supporting-resource repository, not SAT/H(s)H theory authority.
 
-- normally a **Chicago-style citation to the original external source**;
-- an accurately attributed **quotation/extract** with page/location and source identification;
-- a clearly identified **summary/paraphrase** with source citation/provenance;
-- for private/raw project data, an appropriate **public-safe extract or summary** stating what was analyzed and its provenance.
+When a paper or dataset supports a scientific statement, cite the **original external source** as the primary bibliographic reference, with the exact HSH_RESOURCES path, content hash, and/or public repository link as an archival locator where useful. Preserve page, section, figure, version, and date anchors. A repository copy is not a substitute for checking the original source.
 
-Internal ledgers/research notes may retain an HSH_RESOURCES repository-relative path and content hash so the exact archived copy can be recovered. That private locator is not itself the public citation.
+For data or other materials with separate access, consent, license, or publication restrictions, follow those restrictions regardless of the repository's public visibility. Do not assume that public access equals permission to republish or repurpose.
 
-Private source repository for scientific papers, raw datasets, and their derived navigation artifacts used during the H(s)H reconstruction.
+Public source repository for scientific papers, datasets, reference material, and derived navigation artifacts used during the H(s)H reconstruction.
 
-This repository is evidence storage, not the public synthesis. A paper's presence here does not endorse it, make it relevant, or establish an H(s)H claim. Public synthesis statements belong in [`Satobloc/HsH`](https://github.com/Satobloc/HsH) and should cite the original external source supporting the statement; internal citation handoffs may additionally record the exact resource copy used here.
+This repository is evidence storage and a public research reference, not the public synthesis or theory-status authority. A paper's presence here does not endorse it, make it relevant, or establish an H(s)H claim. Public synthesis statements belong in [`Satobloc/HsH`](https://github.com/Satobloc/HsH) and should cite the original external source supporting the statement; citation handoffs may additionally record the exact resource copy and repository path used here.
 
 ## Start here
 
@@ -51,7 +50,7 @@ Supporting layers remain separate:
 
 SAT/H(s)H research and development is reconstructed from the project's own Fundamental Intuitions and internal SAT → SAT-O → 4DHH → Blockwave/Satobloc → H(s)H development. External literature is stored here for bibliographic credit, standard mathematical/physical context, empirical evidence and constraints, prior-art comparison, and explicitly provenance-labeled imports. Related outside theories are not silently treated as the generative basis of H(s)H.
 
-The source-side citation and handoff surface is `indexes/HUMAN_BIBLIOGRAPHY.md`. The receiving point-of-use ledger in the public theory repository is `Satobloc/HsH/ledgers/CITATION_LEDGER.md`. When an actual citation need is identified, record the same stable `CITE-YYYY-NNN` handoff ID on both sides with the exact source and theory destination. The HSH_RESOURCES side may store the private archived-copy path/hash; the public HsH side should expose the bibliographic citation/source rather than the private repo link.
+The source-side citation and handoff surface is `indexes/HUMAN_BIBLIOGRAPHY.md`. The receiving point-of-use ledger in the public theory repository is `Satobloc/HsH/ledgers/CITATION_LEDGER.md`. When an actual citation need is identified, record the same stable `CITE-YYYY-NNN` handoff ID on both sides with the exact source and theory destination. The HSH_RESOURCES side may store the archived-copy path/hash; the public HsH side should expose the bibliographic citation/source rather than the private repo link.
 
 ## Repository layers
 

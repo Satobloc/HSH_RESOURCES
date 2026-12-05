@@ -1,6 +1,6 @@
-# Private HSH_RESOURCES Cross-Formalism Reference Index | 2026-10-10
+# HSH_RESOURCES Cross-Formalism Reference Index | 2026-10-10
 
-**INTERNAL REFERENCE ONLY.** This repository is private supporting research infrastructure. Its locators must not become public HsH or SAT links. Public-facing work cites original external sources or public-safe sourced extracts. This index is not SAT/H(s)H theory authority.
+**PUBLIC REFERENCE INDEX.** HSH_RESOURCES is a public supporting research library; its source paths and index entries may be linked from HsH and SAT/archive documentation. Cite the original external source for scholarly claims and use repository paths/hashes as archival provenance where useful. This index is not SAT/H(s)H theory authority.
 
 | Resource route | Index purpose | Relevant CF keys |
 |---|---|---|
@@ -19,4 +19,4 @@
 | `HQ/TOOL_CHEST.md`, `HQ/THE_WAR_ROOM/DECLARATION.txt` | worker reference and tool routing | all |
 | `!_HSH_RESOURCES_INDEX.md` | human source navigation | all |
 
-**Reference statuses:** `UNREVIEWED / SOURCE-VERIFIED / TECHNIQUE-CHECKED / PROJECT-MAPPED / DEFERRED`. A filename, index entry, or bibliography record does not certify a paper's result. Hypothesis H proper and directly Schreiber-authored content remain off limits; scoped other prior art is comparator-only after internal precedent. The corresponding public HsH cross-formalism index is available through the project workspace but **should not link back to this private index**.
+**Reference statuses:** `UNREVIEWED / SOURCE-VERIFIED / TECHNIQUE-CHECKED / PROJECT-MAPPED / DEFERRED`. A filename, index entry, or bibliography record does not certify a paper's result. Hypothesis H proper and directly Schreiber-authored content remain off limits; scoped other prior art is comparator-only after internal precedent. The corresponding HsH cross-formalism index may link back to this public resource index when useful; preserve the distinction between reference navigation and theory authority.
