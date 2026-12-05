@@ -4,9 +4,9 @@ The bibliography answers **what sources are available**. Citation work answers a
 
 The HsH point-of-use citation ledger remains the controlling work surface. This document describes the research-side automation around it.
 
-## Public/private boundary
+## Public reference and point-of-use citation boundary
 
-`HSH_RESOURCES` is a private reference warehouse. Its repository paths and URLs are useful for internal recovery and verification, but they are **not the public citation surface**.
+`HSH_RESOURCES` is a public reference library. Its repository paths and URLs are available as direct, reproducible archival locators and may be linked from public HsH/SAT documentation. For scholarly claims about an external paper or dataset, the original external source remains the primary citation; the HSH_RESOURCES copy identifies the archived artifact used.
 
 The public project-record cross-link is:
 
@@ -17,9 +17,9 @@ When evidence from HSH_RESOURCES is used in either public repository, the public
 - a **Chicago-style citation to the original external source**;
 - an attributed **quotation/extract** with page or location information;
 - a sourced **summary/paraphrase** with enough provenance to identify the original source;
-- for private/raw project data, a **public-safe extract or summary** describing what was analyzed and its provenance.
+- for data or materials subject to separate access, consent, license, or publication restrictions, a **public-safe extract or summary** describing what was analyzed and its provenance.
 
-The private-side citation handoff may additionally preserve the exact HSH_RESOURCES path, content hash, extraction path, and review notes. Those internal locators are for reproducibility/recovery, not substitutes for the public citation.
+The source-side citation handoff should preserve the exact HSH_RESOURCES path, content hash, extraction path, and review notes. Those locators support reproducibility and recovery; they supplement rather than replace the original-source citation.
 
 ## Core flow
 
@@ -53,7 +53,7 @@ A useful citation-need object should retain:
 - search terms / concepts;
 - candidate source IDs;
 - selected original source identity and page/section anchors;
-- private archived-copy path/hash when useful for recovery;
+- archived-copy path/hash when useful for recovery;
 - reviewer note explaining why the source supports the proposition.
 
 ## What can be automated
@@ -82,7 +82,7 @@ This means automated “pull the relevant pages” should be implemented as a ch
 arXiv ID / scanner hit
 → metadata
 → PDF/source retrieval
-→ private archive + hash
+→ repository archive + hash
 → page-marked extraction/OCR
 → full-text candidate search
 → exact page review
@@ -98,7 +98,7 @@ Automation may propose:
 - short support synopsis;
 - Chicago-style bibliographic record;
 - ledger handoff ID;
-- private archived-copy locator/hash for internal recovery.
+- archived-copy locator/hash for internal recovery.
 
 It should never mark a citation `VERIFIED` merely because terms overlap.
 
