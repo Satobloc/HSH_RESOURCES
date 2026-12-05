@@ -1,22 +1,22 @@
-# Sites — Private LLM Workshop
+# Sites — Publicly Visible LLM Work-in-Progress Workshop
 
-Status: active private adjunct to the main Sites workspace.
+Status: active noncanonical adjunct to the main Sites workspace; committed contents are publicly visible.
 
-This folder is the **private Sites-specific LLM workshop** inside the private HSH_RESOURCES repository.
+This folder is the **work-in-progress Sites-specific LLM workshop** inside the public HSH_RESOURCES repository. The word “private” in the historical folder/workflow naming does not restrict GitHub access; all committed material here is publicly readable.
 
 It is **not** the main Sites workspace.
 
-The main Sites workspace remains the Glass Sausage Factory. That is the primary place for ordinary Sites planning, priorities, current site-development decisions, and the overall Sites workstream. This private workshop exists only for material that should stay off that main surface for now.
+The main Sites workspace remains the Glass Sausage Factory. That is the primary place for ordinary Sites planning, priorities, current site-development decisions, and the overall Sites workstream. This work-in-progress area holds material that is not yet part of the main Sites workstream. Do not use it for confidential, contributor-sensitive, or access-restricted content; store such material outside this public repository.
 
 ## What belongs here
 
-- private Sites handoff notes;
-- source-sensitive or contributor-sensitive questions;
+- Sites handoff notes that are appropriate for public repository storage;
+- questions about sources or contributors that can be documented publicly;
 - experimental page/build variants;
 - implementation feedback that is useful to another LLM but not ready for the main Sites workspace;
-- private reconstruction/Sites interface notes;
+- provisional reconstruction/Sites interface notes;
 - provisional site packets and alternate versions;
-- private editorial questions and replies;
+- unresolved editorial questions and replies appropriate for public storage;
 - small module/UI experiments that may later be promoted.
 
 ## What does not belong here by default
@@ -29,11 +29,11 @@ The main Sites workspace remains the Glass Sausage Factory. That is the primary 
 
 ## Relationship to the main Sites workspace
 
-Use this folder as a **private side-channel / back room** for Sites work.
+Use this folder as a **noncanonical workbench** for Sites work. It is not a private or access-restricted channel.
 
 Useful loop:
 
-`main Glass Sausage Factory Sites workspace -> private question/experiment here -> LLM review / source work -> note or packet back to main Sites workspace`
+`main Glass Sausage Factory Sites workspace -> work-in-progress question/experiment here -> LLM review / source work -> note or packet back to main Sites workspace`
 
 The Glass Sausage Factory remains the control surface. This folder should not grow into a competing second Sites headquarters.
 
@@ -45,4 +45,4 @@ Current examples already here include FLC notes/handoff/site-packet material; th
 
 ## Promotion rule
 
-When a private Sites note or experiment becomes ordinary current Sites work, move or restate the useful result in the main Glass Sausage Factory Sites workspace rather than leaving the private workshop as the only source of truth.
+When a work-in-progress Sites note or experiment becomes ordinary current Sites work, move or restate the useful result in the main Glass Sausage Factory Sites workspace rather than leaving the private workshop as the only source of truth.
