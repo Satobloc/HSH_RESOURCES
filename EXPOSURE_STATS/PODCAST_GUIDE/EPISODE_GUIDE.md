@@ -2,9 +2,9 @@
 
 Mechanical cross-repository guide. Podcast transcripts are public-exposure evidence, not automatic SAT/H(s)H core authority.
 
-Episodes represented: **143**  
-Source instances: **719**  
-Analytics/metadata instances: **241**
+Episodes represented: **144**  
+Source instances: **748**  
+Analytics/metadata instances: **251**
 
 | Date | Episode | Transcript | Sources | Review signals |
 |---|---|---|---:|---|
@@ -148,6 +148,7 @@ Analytics/metadata instances: **241**
 | 2026-09-06 | Majorana Coupling & Coiled Cooper Pairing | located | 3 | rigor signal, field-language hazard |
 | 2026-09-06 | Majorana Coupling & Coiled Cooper Pairing (1) | located | 1 | rigor signal, field-language hazard |
 | 2026-09-06 | Zitterbewegung & Worldtubes | located | 1 | rigor signal, field-language hazard |
+| undated | 2026-10-26 1124Z PODCAST TRANSCRIPT PROVENANCE GATE | located | 1 | rigor signal, field-language hazard |
 | undated | CROSS TRANSCRIPT KEYWORD INDEX | located | 1 |  |
 | undated | Scalar-Angular Theory Field Notes - Neutrino-Photon Identity, Quantum Tunneling, and Chondrules(..!) | located | 1 | rigor signal, field-language hazard |
 | undated | Scalar-Angular Theory Field Notes - Prior Model Prediction Drop 3.1.26 | located | 2 | insight-generation requested, rigor signal, field-language hazard |
