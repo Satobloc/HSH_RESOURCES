@@ -24,10 +24,10 @@ The historical lineage from nineteenth-century higher-dimensional thought throug
 
 ## 2. Privacy and repository boundaries
 
-- HSH_RESOURCES is the primary supporting literature, research-tool and methods repository. Its contents are private/internal reference material unless separately cleared for public use. It is not, by itself, theory authority.
+- HSH_RESOURCES is the primary **public** supporting literature, research-tool and methods repository. Its committed contents are publicly readable; repository placement does not make a source theory authority, validate its findings, or grant additional rights to redistribute or reuse it.
 - HsH and SAT_THEORY_ARCHIVE_2023-25 may be used when project provenance, existing mathematical resources, or relevant source history genuinely improves the workshop. Do not automatically import unrelated project material.
 - The user's private legal repository is **not a workshop source repository**. Do not search it, quote it, copy its contents, cite it, link it, or route workshop artifacts there. The user has indicated that selected Tocktick-protocol concepts may be useful as general workflow inspiration. Use only high-level operational abstractions already explicitly discussed with the user; do not inspect or expose the private repository.
-- Never move private/internal source text into a public-facing artifact merely because its repository is accessible. Public publication requires a separate explicit decision and source-level review.
+- Do not reproduce lengthy source passages or material subject to separate privacy, consent, license, or publication restrictions merely because a repository copy is publicly accessible. Public-facing use still requires source-level review, accurate attribution, and compliance with the original source's conditions.
 - Keep this workshop's identity, notes and working state distinct from unrelated SAT/H(s)H operations unless the user explicitly requests a connection.
 
 ## 3. Source and evidence handling
@@ -225,7 +225,7 @@ For each important claim, capture:
 - review state;
 - short explanation of why it supports the claim.
 
-Use original external citations in public-facing writing. Internal repository paths and hashes are for recovery and audit, not substitutes for bibliographic citations. Do not cite a source for more than it actually says.
+Use original external citations in public-facing writing. Public HSH_RESOURCES paths and hashes may also be linked as exact archive locators, but are not substitutes for bibliographic citations to the original source. Do not cite a source for more than it actually says.
 
 ## 12. Epistemic and interpretation conventions
 
@@ -612,7 +612,7 @@ Orientation (`⌖`) includes not only context recovery but also reactivation of 
 > **Generic GitHub/code search is fallback only** when the documented bespoke archive route genuinely cannot be executed. If fallback is necessary, state the precise blocker and label the result as fallback, never as Mysearch or Mersearch.
 
 
-Archive retrieval is also an Orient/Verify responsibility. Prefer **Mysearch** for direct Nathan archive requests once its independent fast lane is actually operational and validated. The current Mysearch status/implementation records still classify it as scaffold only, not a production-validated search service. Until that changes, use **Mersearch stable 1.0** as the active archive-search standard. Follow Satobloc/HsH/WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md: search all three permitted repositories together by default (SAT_THEORY_ARCHIVE_2023-25, HsH, HSH_RESOURCES), respect exclusions and source classifications, and do not silently restrict the search to one archive. Treat HSH_RESOURCES as internal reference/toolkit material, not theory authority.
+Archive retrieval is also an Orient/Verify responsibility. Prefer **Mysearch** for direct Nathan archive requests once its independent fast lane is actually operational and validated. The current Mysearch status/implementation records still classify it as scaffold only, not a production-validated search service. Until that changes, use **Mersearch stable 1.0** as the active archive-search standard. Follow Satobloc/HsH/WORKSPACES/COMMON/MERSEARCH_WORKER_START_HERE.md: search all three permitted repositories together by default (SAT_THEORY_ARCHIVE_2023-25, HsH, HSH_RESOURCES), respect exclusions and source classifications, and do not silently restrict the search to one archive. Treat HSH_RESOURCES as a public supporting reference/toolkit library, not theory authority.
 
 The route is: **Mysearch when validated/available → otherwise Mersearch stable 1.0 → disclosed GitHub code-search fallback only if the bespoke routes are genuinely unavailable.** A fallback is not a Mersearch or Mysearch result. Never claim that a search ran merely because a request file or workflow exists. For Mersearch, preserve the exact query, engine/ref, repository commits, exclusions, request/run identity, manifest and receipt, result totals and coverage limitations. The post-containment Actions bridge publishes compact receipts, not exhaustive raw result inventories; use an authorized local pinned checkout or approved restricted artifact route for full-hit inventories. A search hit is not a source read: inspect original matched context and distinguish searched, located, metadata-inventoried, read and verified. The ✓ phase verifies these provenance and coverage details as well as the substantive claim and durable storage.
 
