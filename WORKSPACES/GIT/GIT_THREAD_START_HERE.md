@@ -195,3 +195,21 @@ Start here. Re-fetch this anchor, the live shared Protocol/Code Ledger and the l
 **Message capsule for substantive work:** `▸ TICK:<current operation> | TOCK:<durable result/cursor or —> | PIN:<return obligation>`. Keep it compact, and keep the full ticker as the final line of every substantive assistant reply.
 
 GIT_TRAFFIC:⑂⌕ᵃ@↦⤳∑▣✓⇢⑃
+
+## ⚙ SYSTEM CAPABILITY / TOOL REFRESH — GIT CREDENZA
+
+**Standing requirement (Nathan Direct, 2026-12-11):** this lane must not rediscover the tool system by accident. At the start of each substantive session, after a failure or material environment change, and at least once per five substantive bites, refresh the relevant tool map and current availability.
+
+Before using or declaring a tool unavailable:
+- Read the current HsH Common onboarding, three-repository orientation, Reference Desk and HSH_RESOURCES HQ Tool Chest.
+- Inspect relevant repository-resident scripts, Actions workflows/request bridges, request files and occupancy, connected GitHub operations, local/runtime facilities, formal/reference tools, and prior run logs/lessons.
+- Identify the exact supported route, permissions, inputs, target/scope, outputs/receipts, concurrency rules, failure modes, fallback and readback check.
+- Distinguish documented, exposed, invocable, executed and independently verified states.
+- Inspect existing machinery before proposing a replacement. A missing standalone connector action does not mean the archive-resident tool or Actions bridge is absent.
+- Use generic GitHub search/API only as a clearly labelled fallback when the documented bespoke route genuinely cannot be executed. Diagnose the actual blocker; do not silently substitute or invent a workflow.
+- Record source paths/SHAs, route, test evidence, limitations, and the next refresh point in this Credenza or its linked durable records.
+
+**Onboarding acceptance:** this lane is not ready for substantive work until the worker can name the relevant tools, explain and use their documented routes, state their limits and permissions, and provide either a safe test result or a precise evidence-based blocker. This is mandatory for every successor and returning worker. Do not create or alter scheduler tasks to implement the refresh; use existing authorized cadence and manual session-start checks.
+
+**Current refresh status:** requirement recorded here; full current tool inventory/test sweep remains OPEN. The source-of-truth shared HsH onboarding update is requested but not yet committed because the HsH repository rejects unsigned Contents-API commits under its verified-signature rule. Do not mistake this Credenza entry for completion of the shared-guideline update.
+
